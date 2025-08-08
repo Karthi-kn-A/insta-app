@@ -1,5 +1,6 @@
 import React from 'react'
 
+import home from "src/assets/home.png"
 import {useNavigate} from 'react-router-dom'
 
 function Sidebar() {
@@ -12,7 +13,7 @@ function Sidebar() {
         <div className="position-fixed top-0 d-flex flex-column gap-4 ">
             <img className="textlogo " src="src/assets/Instatext3.png" alt=""/>
 
-            <div className="Menu bar"><img className="homelogo" src="src/assets/home.png"/>Home</div>
+            <div className="Menu bar"><img className="homelogo" src={home}/>Home</div>
             <div className="Menu bar"><img className="homelogo" src="src/assets/search1.png"/>Search</div>
             <div className="Menu bar"><img className="homelogo" src="src/assets/Explore.jpg"/>Explore</div>
             <div className="Menu bar"><img className="homelogo" src="src/assets/Reels2.png"/>Reels</div>
