@@ -1,0 +1,170 @@
+{
+  "Posts": [
+    {
+      "id": "1",
+      "user": {
+        "id": 102,
+        "username": "kowshik_kumar_81",
+        "profilepic": "src/assets/Kowshik.jpg"
+      },
+      "image": "src/assets/Pic1.jpg",
+      "caption": "TVK Thalapathy to Thalaivar",
+      "Like": 2134,
+      "commnets": [
+        {
+          "user": "karthi_keyan_26",
+          "comment": "Wow!"
+        },
+        {
+          "user": "ikram_mulla_23",
+          "comment": "Beautiful da"
+        },
+        {
+          "user": "kutty_karthi_54",
+          "comment": "Super Bro"
+        }
+      ],
+      "timestamp": "2m"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 101,
+        "username": "karthi_keyan_23",
+        "profilepic": "src/assets/Karthi1.jpg"
+      },
+      "image": "src/assets/pic2.jpg",
+      "caption": "Hitman🔥Rohit Gurunath Sharma✨⚡",
+      "Like": 2003,
+      "commnets": [
+        {
+          "user": "karthi_keyan_26",
+          "comment": "Wow!"
+        },
+        {
+          "user": "ikram_mulla_23",
+          "comment": "Beautiful da"
+        },
+        {
+          "user": "kutty_karthi_54",
+          "comment": "Super Bro"
+        }
+      ],
+      "timestamp": "1hr"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "kutty_karthi_21",
+        "profilepic": "src/assets/Kutty4.jpg"
+      },
+      "image": "src/assets/pic3.jpg",
+      "caption": "Thalapathy🔥VIJAY",
+      "Like": 102354,
+      "commnets": [
+        {
+          "user": "karthi_keyan_26",
+          "comment": "Thalapathy!"
+        },
+        {
+          "user": "ikram_mulla_23",
+          "comment": "Awesome da"
+        },
+        {
+          "user": "kowshik_kumar_35",
+          "comment": "Super Bro"
+        }
+      ],
+      "timestamp": "12d"
+    }
+  ],
+  "Profile": {
+    "id": 101,
+    "username": "karthi_1573",
+    "profilepic": "src/assets/Karthi1.jpg"
+  },
+  "Suggestion": [
+    {
+      "id": "101",
+      "username": "loga_vignesh_23",
+      "profilepic": "src/assets/loga.jpg"
+    },
+    {
+      "id": "102",
+      "username": "kowshik_kumar_81",
+      "profilepic": "src/assets/Kowshik.jpg"
+    },
+    {
+      "id": "103",
+      "username": "kutty_karthi_21",
+      "profilepic": "src/assets/Kutty4.jpg"
+    },
+    {
+      "id": "104",
+      "username": "venkat_krishnan_27",
+      "profilepic": "src/assets/venkat.jpg"
+    },
+    {
+      "id": "105",
+      "username": "sandy_santhosh_09",
+      "profilepic": "src/assets/sandy.jpg"
+    }
+  ],
+  "Storys": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "karthi_keyan_23",
+        "profilepic": "/src/assets/Karthi1.jpg"
+      },
+      "image": "/src/assets/story2.jpg"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "kowshik_kumar_81",
+        "profilepic": "/src/assets/Kowshik.jpg"
+      },
+      "image": "/src/assets/story1.webp"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "kutty_karthi_21",
+        "profilepic": "/src/assets/Kutty4.jpg"
+      },
+      "image": "/src/assets/story4.jpg"
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": 104,
+        "username": "loga_vignesh_23",
+        "profilepic": "/src/assets/loga.jpg"
+      },
+      "image": "/src/assets/story5.webp"
+    },
+    {
+      "id": "5",
+      "user": {
+        "id": 105,
+        "username": "venkat_krishnan_27",
+        "profilepic": "/src/assets/venkat.jpg"
+      },
+      "image": "/src/assets/story1.webp"
+    },
+    {
+      "id": "6",
+      "user": {
+        "id": 106,
+        "username": "sandy_santhosh_09",
+        "profilepic": "/src/assets/sandy.jpg"
+      },
+      "image": "/src/assets/story5.webp"
+    }
+  ]
+}
