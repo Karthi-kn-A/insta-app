@@ -1,0 +1,281 @@
+.w-20 
+{
+  width: 20%;
+}
+
+.w-30 
+{
+  width: 22%;
+}
+
+.textlogo 
+{
+  width: 100px;
+  margin-top: 20px;
+}
+
+.homelogo 
+{
+  width:18px;
+  margin-right: 10px;
+}
+
+.homelogo1 
+{
+  width: 25px;
+  margin-right: 10px;
+   
+}
+
+.vertical 
+{
+  height: 1000px;
+  padding-top: 0px;
+  margin-left: 250px;
+  color: grey;
+  margin-top: none;
+}
+
+.dp 
+{
+  height: 20px;
+  width: 23px;
+  margin-right: 5px;
+  margin-top: 0px;
+}
+
+.postt 
+{
+  width: 300px;
+}
+
+.postt1 
+{
+  
+  width: 25px;
+  margin-right: 10px;
+   
+}
+
+.postt2 
+{
+  width: 19px;
+  margin-right: 10px;
+}
+
+.postt3
+{
+  width: 27px;
+  margin-right: 10px;
+}
+
+.suggest 
+{
+  width: 80%;
+  margin-left: 0px;
+  margin-top: 20px;
+}
+
+.saved 
+{
+  margin-left: 180px;
+}
+
+.Menu
+{
+  font-size: 12px;
+}
+
+.time 
+{
+  margin-top: 0px;
+  margin-left: 5px;
+  color: grey;
+}
+
+.dot 
+{
+  width: 8px;
+}
+
+.dp1
+{
+  height: 25px;
+  width: 25px;
+  margin-right: 5px;
+  margin-top: 0px;
+  margin-left: 10px;
+}
+
+.switchseeall
+{
+  margin-left: 71px;
+  margin-top: 5px;
+  font-size: 10px; 
+  font-weight: 500; 
+}
+
+.you 
+{
+  margin-left: 13px;
+  color: grey;
+  font-weight: 500;
+  margin-bottom: 0px;
+}
+
+.switchseeall1
+{
+  margin-left: 105px;
+  margin-top: 5px;
+  font-size: 10px;  
+  font-weight: 500;
+  margin-bottom: 0px;
+  
+}
+
+.dp3 
+{
+  height: 30px;
+  width: 30px;
+  margin-right: 5px;
+  margin-top: 0px;
+  margin-left: 10px;
+}
+
+.follow
+{
+  margin-top: 6px;
+  color: #0d6efd;
+
+}
+
+.follow1
+{
+  text-decoration: none;
+}
+
+.hreff 
+{
+  text-decoration: none;
+  color: grey;
+  font-size: 10px;
+  opacity: 0.5;
+}
+
+.hreff:hover 
+{
+  text-decoration: underline;
+}
+
+.hreff1 
+{
+  
+  color: grey;
+  font-size: 10px;
+  opacity: 0.5; 
+  margin-top: 10px;
+}
+
+.linkk
+{
+  margin-top: 0;
+}
+
+.imgdp
+{
+  width: 60px;
+  height: 60px;
+}
+
+.gradient-border 
+{
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  border-radius: 50%;
+  background:linear-gradient(45deg,#ff00ff,#ff6600,#ffcc00);
+}
+
+.storyname 
+{
+  width: 65px;
+  margin-left: 5px;
+}
+
+.storys
+{
+  height: 70px;
+  margin-left: 150px;
+  margin-top: 20px;
+  margin-bottom: 25px;
+}
+
+
+
+.story-container {
+  position: relative;
+  margin-top: 20px;
+  
+}
+
+.storyimg {
+ 
+  height: 700px;
+  border-radius: 10px;
+  display: block;
+}
+
+.story-username {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  color: white;
+  padding: 5px 10px;
+  font-size: 14px;
+  font-weight: 700;
+ 
+}
+
+.story-profilepic {
+  width: 24px;
+  height: 25px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid white;
+}
+
+.photo 
+{
+  width: 120px;
+  height: 120px;
+  border: 2px solid rgb(229, 226, 226);
+}
+
+.profile1 
+{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profilesize 
+{
+  margin-left: 100px;
+}
+
+.input 
+{
+  width: 300px;
+  border: 2px solid black;
+  margin: 0;
+}
+
+.likebt 
+{
+  width: 30px;
+  height: 30px;
+  cursor: pointer;  
+}
